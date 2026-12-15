@@ -51,9 +51,21 @@ coverage.xml
 
 # ---------- Editors / OS ----------
 .vscode/
-.idea/
 *.swp
+
+# JetBrains (PyCharm, Rider, etc.)
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+out/
+.fleet/
+
+# Joe editor
 *~
+DEADJOE
+.#*
 .DS_Store
 Thumbs.db
 
