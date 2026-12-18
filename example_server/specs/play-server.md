@@ -10,6 +10,7 @@ The play server is the source of truth for players and everything else that move
 - Tracking bullets. Bullets are tracked the same way as turtles.
 - Adding NPC turtles when a game has fewer than 40 human players, and driving them by algorithm (see [gameplay](gameplay.md#joining-dying-and-respawning)).
 - Playing a disconnected player's turtle as an NPC until the player reconnects.
+- Sending the world server every player's turtle position each frame, so it knows what is within each client's view radius (see [Player Positions](messages.md#player-positions)).
 
 ## View of the Land
 

@@ -8,6 +8,7 @@ The world server is the source of truth for the square grid.
 
 - Holding the grid (see [World](gameplay.md#world) for the layout).
 - Holding the food pellets: which arena blocks have one and what color it is. The world server spawns new pellets, removes eaten ones, and adds the pellets dropped by dying turtles (see [Food](gameplay.md#food)).
+- Pushing world changes within each client's view radius to that client every frame (see [Game Client ↔ World Server](messages.md#game-client--world-server)). Player positions come from the play server; the world server never accepts a position from a client.
 - Answering polls from the [play server](play-server.md) with the latest grid and pellet updates, so its view of the land stays current (see [Staying in Sync](play-server.md#staying-in-sync)).
 
 ## Eating Pellets
